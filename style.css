@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav{
+    height: 50px;
+    background-color: black;
+
+}
+nav h2{
+    color: white;
+    float: left;
+    font-size: 40px;
+    margin-bottom:20px;
+    padding-left: 20px;
+
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    float: right;
+    /* padding-top: 30px; */
+    margin: 15px;
+}
+.flex{
+    clear: both;
+}
+
+header{
+    background-image: url(headerbg.png);
+    height: 700px;
+    background-size: cover;
+    text-align: center;
+    padding-top: 50px;
+
+}
+h1{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1.5;
+    
+}
+
+hr{
+    width: 50%;
+    height: 3px;
+    background-color: aqua;
+    border: none;
+    margin: 0 auto;
+    font-weight: 0.5px;
+    
+    
+}
+header p{
+    text-align: center;
+    color: white;
+}
+ header a{
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    border: 2px solid aqua;
+    padding: 10px 20px;
+    margin-top: 30px;letter-spacing: 1px;
+
+}
+.section{
+    background-color: rgb(231, 222, 222);
+    height: 250px;
+}
+
+ .section h2 {
+    text-align: center;
+    padding: 30px;
+    padding-bottom: 30px;
+
+}
+.section p{
+    text-align: center;
+    color: gray;
+     letter-spacing: 1.5px;
+    line-height: 1.5;
+    
+}
+.container{
+    width: 50%;
+    margin: 0 auto;
+   
+}
+
+.icons{
+    padding: 20px 0;
+
+}
+.row{
+    width: 90%;
+    margin: auto;
+
+}
+.icon{
+    float: left;
+    width: 30%;
+    margin: 1%;
+    text-align: center;
+}
+.icon i{
+    color: white;
+    background-color: blue;
+    padding: 15px 20px;
+}
+.flex{
+    clear: both;
+}
+
+/* .section{
+    text-align: center;
+    height: 400px;
+
+}
+.section.row1.row2{
+    width: 30%;
+    margin: 1%;
+
+} */
+
+
+.gallery {
+      text-align: center; 
+      height: 600px;
+      
+    }
+    .gallery img {
+      width: 30%; 
+      margin: 1%; }
+
+
+.section2{
+    height: 400px;
+     background-color: rgb(231, 222, 222);
+}
+.section2 p{
+    text-align: center;
+    color: gray;
+     letter-spacing: 1.5px;
+    line-height: 1.5;
+    
+}
+ .section2 h3 {
+    text-align: center;
+    padding: 10px;
+
+}
+
+
+
+.section2 h3{
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 30px;
+    word-spacing: 1.5px;
+}
+
+.form{
+    background-image: url(contactbg.png);
+    height: 400px;
+    
+    
+    
+}
+.intro{
+    text-align: center;
+    padding: 20px;
+
+}
+.intro h3{
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+    word-spacing: 1.5px;
+
+}
+.intro p{
+    color: white;
+}
+
+.form{
+    text-align: center;
+    position: relative;
+}
+
+input{
+    padding: 5px 70px;
+    opacity: 0.3;
+}
+textarea{
+      padding: 30px 70px;
+    opacity: 0.3;
+}
+label{
+    color: white;
+      opacity: 0.3;
+}
+
+.ui a{
+    text-decoration: none;
+    color: white;
+    background: rgba(0,0, 0, 1.5px);
+    border: 2px solid blue;
+    padding: 5px 20px;
+    margin-left:70px;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 100, 0.6);
+}
+footer{
+    height: 50px;
+    background-color: #eee;
+    
+}
+.iconf{
+    float: right;
+    width: 30%;
+     margin-top: 15px;
+
+    
+}
+
+footer p{
+    padding-top:10px ;
+
+    
+  float: left;
+  margin-top:7px ;
+  width: 70%;
+}
+
+
+.iconf a{
+    
+    border: 2px solid white;
+    color: #61c2f7;
+    float: right;
+    position: relative;
+    padding-top: 3px;
+    padding-bottom: 5px;
+}
